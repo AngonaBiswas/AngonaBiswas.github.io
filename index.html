@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angona Biswas | Ph.D. Student, Iowa State University</title>
+  <meta name="description" content="Angona Biswas — Ph.D. student in Electrical and Computer Engineering at Iowa State University working on computer vision, generative vision models, multimodal foundation models (LLMs/VLMs) and agentic AI for scientific imaging.">
+  <meta name="author" content="Angona Biswas">
+  <meta name="keywords" content="Angona Biswas, Iowa State University, computer vision, vision-language models, generative AI, agentic AI, atomic force microscopy, AFM, plant science">
+  <meta property="og:title" content="Angona Biswas | Ph.D. Student, Iowa State University">
+  <meta property="og:description" content="Computer vision, generative vision models, multimodal foundation models and agentic AI for scientific imaging.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://angonabiswas.github.io/">
+  <meta property="og:image" content="https://angonabiswas.github.io/assets/img/profile.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var mode = 'auto';
+      try { mode = localStorage.getItem('themeMode') || 'auto'; } catch (e) {}
+      var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ======================= NAVBAR ======================= -->
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand"><span class="brand-mark">AB</span><span class="brand-text">Angona Biswas</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#engagement">Engagement</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search (Ctrl+K)" title="Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="icon-btn" id="themeToggle" aria-label="Theme" title="Theme: auto"><i class="fa-solid fa-circle-half-stroke"></i></button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ======================= HOME ======================= -->
+<section id="home" class="section hero">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="container hero-grid">
+
+    <aside class="profile-card reveal">
+      <div class="avatar-wrap">
+        <img src="assets/img/profile.jpg" alt="Angona Biswas" class="avatar">
+        <span class="status-dot" title="Open to Summer 2027 internships"></span>
+      </div>
+      <h1 class="name">Angona Biswas</h1>
+      <p class="role">Ph.D. Student &amp; Graduate Research Assistant</p>
+      <p class="affil">
+        <a href="https://sites.google.com/iastate.edu/bacm-lab/home" target="_blank" rel="noopener">BACAM Lab</a><br>
+        <a href="https://www.ece.iastate.edu/" target="_blank" rel="noopener">Department of Electrical and Computer Engineering</a><br>
+        <a href="https://www.iastate.edu/" target="_blank" rel="noopener">Iowa State University</a>
+      </p>
+
+      <ul class="contact-mini">
+        <li>
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:angona3@iastate.edu">angona3@iastate.edu</a>
+          <button class="copy-btn" data-copy="angona3@iastate.edu" title="Copy email" aria-label="Copy email"><i class="fa-regular fa-copy"></i></button>
+        </li>
+        <li><i class="fa-solid fa-location-dot"></i><span>Coover Hall, Ames, IA</span></li>
+        <li><i class="fa-solid fa-address-card"></i><a href="#contact">Contact me</a></li>
+      </ul>
+
+      <div class="socials">
+        <a href="mailto:angona3@iastate.edu" data-tip="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://scholar.google.com/citations?user=woiE2RUAAAAJ&hl=en" target="_blank" rel="noopener" data-tip="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://github.com/AngonaBiswas" target="_blank" rel="noopener" data-tip="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/angona-biswas-15944a193/" target="_blank" rel="noopener" data-tip="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="assets/files/CV_Angona_Biswas.pdf" target="_blank" rel="noopener" data-tip="Curriculum Vitae" class="cv-pill">CV</a>
+      </div>
+    </aside>
+
+    <div class="about">
+      <h2 class="section-title reveal">About Me</h2>
+      <p class="typed-line reveal">Working on <span id="typed" class="typed"></span><span class="caret">|</span></p>
+      <p class="reveal">
+        I am a Ph.D. student in Electrical and Computer Engineering at <strong>Iowa State University</strong>. I work in the
+        <a href="https://sites.google.com/iastate.edu/bacm-lab/home" target="_blank" rel="noopener">BACAM Lab</a> under the supervision of
+        <a href="https://www.ece.iastate.edu/" target="_blank" rel="noopener">Dr. Anwesha Sarkar</a>, with co-mentorship from
+        <a href="https://www.me.iastate.edu/" target="_blank" rel="noopener">Dr. Adarsh Krishnamurthy</a>.
+        I am also completing an M.Sc. in Electrical Engineering (expected December 2026).
+      </p>
+      <p class="reveal">
+        My research focuses on <strong>adapting computer vision and multimodal foundation models to scientific imaging</strong>, where data is
+        noisy, scarce and expensive to label. I have built masked-autoencoder and diffusion-based frameworks that restore defective atomic force
+        microscopy (AFM) images, LLM-integrated decision support for AFM defect classification, in-context vision-language models (VLMs) for few-shot
+        cell detection, and training-free agentic VLM pipelines for fine-grained morphology classification. My applications span microscopy,
+        biomedical imaging, plant science and agriculture.
+      </p>
+      <div class="callout reveal">
+        <i class="fa-solid fa-briefcase"></i>
+        <span>I am seeking <strong>Summer 2027 research internships</strong> in foundation models (LLM/VLM), agentic AI, generative vision, and AI for agriculture and robotics. Open to relocating anywhere in the USA.</span>
+      </div>
+      <p class="download reveal">
+        <i class="fa-solid fa-download"></i> Download my <a href="assets/files/CV_Angona_Biswas.pdf" target="_blank" rel="noopener">curriculum vitae</a>. Feel free to reach out for any discussion.
+      </p>
+
+      <div class="stats reveal">
+        <div class="stat"><span class="num" data-count="11">0</span><span class="lbl">Journal articles &amp; preprints</span></div>
+        <div class="stat"><span class="num" data-count="5">0</span><span class="lbl">Book chapters</span></div>
+        <div class="stat"><span class="num" data-count="3">0</span><span class="lbl">Conference papers</span></div>
+        <div class="stat"><span class="num" data-count="4" data-suffix="+">0</span><span class="lbl">Years in deep learning</span></div>
+      </div>
+
+      <div class="two-col">
+        <div class="reveal">
+          <h3 class="sub-title">Research Interest</h3>
+          <ul class="interest-list">
+            <li><i class="fa-solid fa-eye"></i>Computer Vision &amp; Multimodal Learning</li>
+            <li><i class="fa-solid fa-wand-magic-sparkles"></i>Generative Vision Models for Scientific Imaging</li>
+            <li><i class="fa-solid fa-diagram-project"></i>Vision-Language Models &amp; Agentic AI Workflows</li>
+            <li><i class="fa-solid fa-seedling"></i>AI for Microscopy, Plant Science &amp; Agriculture</li>
+            <li><i class="fa-solid fa-robot"></i>Robotics &amp; UAV-based Remote Sensing</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3 class="sub-title">Education</h3>
+          <ul class="edu-list">
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="deg">Ph.D. in Electrical &amp; Computer Engineering</span> <span class="yr">(2024 – Present)</span><br>
+                Iowa State University, Ames, IA<br>
+                <em class="thesis">Focus: Generative vision models and LLM-based defect detection for AFM imaging (AI-AFM)</em>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="deg">M.Sc. in Electrical Engineering</span> <span class="yr">(2024 – 2026)</span><br>
+                Iowa State University, Ames, IA<br>
+                <em class="thesis">Thesis: “Agentic vision-language reasoning with reference-guided verification for boar sperm morphology classification”</em>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="deg">B.Sc. in Electronics &amp; Telecommunication Engineering</span> <span class="yr">(2017 – 2022)</span><br>
+                Chittagong University of Engineering &amp; Technology, Bangladesh<br>
+                <em class="thesis">CGPA 3.77/4.00 · Thesis: Hybrid CNN–ML ensembles for brain tumor MRI classification</em>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NEWS ======================= -->
+<section id="news" class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">News</h2>
+    <ul class="news-list" id="newsList"></ul>
+    <button class="ghost-btn" id="newsMore"><i class="fa-solid fa-chevron-down"></i> Show all news</button>
+  </div>
+</section>
+
+<!-- ======================= RESEARCH ======================= -->
+<section id="research" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Research</h2>
+    <p class="muted reveal">An interactive map of how my research interests connect to projects. Hover over a node to trace its links, or click a project to jump to it.</p>
+
+    <div class="viz-card reveal">
+      <svg id="researchMap" viewBox="0 0 1000 520" role="img" aria-label="Research map linking interests to projects"></svg>
+      <div class="viz-tip" id="vizTip"></div>
+    </div>
+
+    <div class="card-grid" id="projectGrid">
+      <article class="card reveal" id="proj-aiafm">
+        <div class="card-top"><span class="card-tag">Ph.D. Thesis</span><i class="fa-solid fa-microscope card-ico"></i></div>
+        <h3>AI-AFM Image Restoration</h3>
+        <p>A generative vision framework that reconstructs artifact-affected regions (tip contamination, probe non-tracking) in AFM topography scans to reduce costly re-imaging. An ImageNet-pretrained MAE (ViT-B/16) is fine-tuned on a multi-lab AFM dataset with defect-region masking, and a Streamlit tool supports interactive correction.</p>
+        <div class="chips"><span>MAE</span><span>ViT-B/16</span><span>Inpainting</span><span>Streamlit</span></div>
+      </article>
+      <article class="card reveal" id="proj-agentic">
+        <div class="card-top"><span class="card-tag">M.Sc. Thesis</span><i class="fa-solid fa-diagram-project card-ico"></i></div>
+        <h3>Agentic VLM Morphology Classification</h3>
+        <p>A training-free, five-call agentic pipeline on VLMs (Qwen2.5-VL-72B, GPT, Claude) for 16-class sperm morphology classification. It covers a quality check, region evidence, knowledge-base-guided shortlisting, top-2 verification against <em>k</em> labeled references, and a confidence-triggered second look.</p>
+        <div class="chips"><span>Agentic AI</span><span>VLM</span><span>In-context learning</span><span>Calibration</span></div>
+      </article>
+      <article class="card reveal" id="proj-llm">
+        <div class="card-top"><span class="card-tag">IEEE OJIM 2025</span><i class="fa-solid fa-comments card-ico"></i></div>
+        <h3>LLM-Integrated AFM Defect Classification</h3>
+        <p>A deep-learning defect classifier coupled with an LLM assistant that returns corrective imaging guidance in natural language. It is trained on an AFM defect dataset curated from scratch and reaches 91.43% overall accuracy through transfer learning and layer-wise fine-tuning.</p>
+        <div class="chips"><span>LLM</span><span>CNN</span><span>Transfer learning</span></div>
+      </article>
+      <article class="card reveal" id="proj-microod">
+        <div class="card-top"><span class="card-tag">Frontiers in AI 2026</span><i class="fa-solid fa-eye card-ico"></i></div>
+        <h3>Micro-OD: Few-Shot VLM Cell Detection</h3>
+        <p>A 252-image benchmark spanning 11 cell types from 4 sources. Eight VLMs are evaluated under zero- and few-shot in-context learning, with and without reasoning tokens, alongside a hybrid detector + VLM-classifier pipeline.</p>
+        <div class="chips"><span>VLM</span><span>Benchmark</span><span>Object detection</span></div>
+      </article>
+      <article class="card reveal" id="proj-diffusion">
+        <div class="card-top"><span class="card-tag">Generative AI</span><i class="fa-solid fa-wand-magic-sparkles card-ico"></i></div>
+        <h3>Diffusion-Based AFM Synthesis</h3>
+        <p>Stable Diffusion v1.5 is fine-tuned with LoRA to synthesize realistic AFM microfibril images, which are validated against real data with statistical morphology metrics. This is the generative component of a generative-physics framework for plant cell wall mechanics.</p>
+        <div class="chips"><span>Stable Diffusion</span><span>LoRA</span><span>Synthetic data</span></div>
+      </article>
+      <article class="card reveal" id="proj-cotton">
+        <div class="card-top"><span class="card-tag">Curr. Plant Biol. 2026</span><i class="fa-solid fa-seedling card-ico"></i></div>
+        <h3>Multimodal ML for Cotton Phenotyping</h3>
+        <p>Machine-learning models fuse AFM nanomechanical and transcriptomic features to predict cotton fiber phenotypic traits, with cross-species generalization.</p>
+        <div class="chips"><span>Multimodal ML</span><span>Omics</span><span>Plant science</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= EXPERIENCE ======================= -->
+<section id="experience" class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">Experience</h2>
+    <div class="exp-grid">
+      <article class="exp-card reveal">
+        <div class="logo logo-isu">ISU</div>
+        <div>
+          <h3>Graduate Research Assistant</h3>
+          <p class="org"><a href="https://sites.google.com/iastate.edu/bacm-lab/home" target="_blank" rel="noopener">BACAM Lab, Iowa State University</a></p>
+          <p>Supervisor: Dr. Anwesha Sarkar</p>
+          <p>Topic: Generative vision and multimodal foundation models (LLM/VLM) for AFM and microscopy imaging</p>
+          <p class="meta"><span>Aug 2024 – Present</span><span>Ames, IA</span></p>
+        </div>
+      </article>
+      <article class="exp-card reveal">
+        <div class="logo logo-diu">DIU</div>
+        <div>
+          <h3>Lecturer</h3>
+          <p class="org">Dept. of Computer Science and Engineering, Daffodil International University</p>
+          <p>Courses: Digital Electronics (CSE 223, CSE 224), Embedded Systems (CSE 423)</p>
+          <p>Theory and lab teaching, assessment design, student mentoring</p>
+          <p class="meta"><span>Feb 2024 – Jun 2024</span><span>Dhaka, Bangladesh</span></p>
+        </div>
+      </article>
+      <article class="exp-card reveal">
+        <div class="logo logo-pa">PA</div>
+        <div>
+          <h3>Research Assistant &amp; Course Instructor</h3>
+          <p class="org">Pioneer Alpha (Amar iSchool Project)</p>
+          <p>Led machine learning and deep learning research projects that resulted in publications</p>
+          <p>Mentored research teams and designed research-course curricula</p>
+          <p class="meta"><span>Jul 2022 – Jul 2024</span><span>Dhaka, Bangladesh</span></p>
+        </div>
+      </article>
+      <article class="exp-card reveal">
+        <div class="logo logo-ae">AE</div>
+        <div>
+          <h3>Research Mentor</h3>
+          <p class="org">Adroit Education</p>
+          <p>Lectured the research course and Python fundamentals for machine learning</p>
+          <p class="meta"><span>Jul 2023 – Dec 2023</span><span>Dhaka, Bangladesh</span></p>
+        </div>
+      </article>
+      <article class="exp-card reveal">
+        <div class="logo logo-pu">PU</div>
+        <div>
+          <h3>Part-time Lecturer</h3>
+          <p class="org">ECE Faculty, Presidency University</p>
+          <p>Courses: Electronic Devices &amp; Circuits, Digital Electronics</p>
+          <p class="meta"><span>Jan 2023 – Jul 2023</span><span>Dhaka, Bangladesh</span></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-title reveal">Technical Skills</h3>
+    <div class="skill-grid reveal">
+      <div class="skill"><span class="sk-label"><i class="fa-solid fa-code"></i> Languages</span><div class="chips"><span>Python</span><span>C/C++</span><span>MATLAB</span></div></div>
+      <div class="skill"><span class="sk-label"><i class="fa-solid fa-layer-group"></i> ML / DL</span><div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>XGBoost</span><span>Hugging Face</span></div></div>
+      <div class="skill"><span class="sk-label"><i class="fa-solid fa-comments"></i> LLM / VLM</span><div class="chips"><span>In-context learning</span><span>Few-shot</span><span>Prompt engineering</span><span>Agentic AI</span><span>Multimodal reasoning</span></div></div>
+      <div class="skill"><span class="sk-label"><i class="fa-solid fa-eye"></i> Vision</span><div class="chips"><span>Classification</span><span>Detection</span><span>ResNet / DenseNet / EfficientNet</span><span>ViT</span><span>Transfer learning</span></div></div>
+      <div class="skill"><span class="sk-label"><i class="fa-solid fa-wand-magic-sparkles"></i> Generative</span><div class="chips"><span>Masked autoencoders</span><span>Stable Diffusion</span><span>LoRA</span><span>Inpainting</span></div></div>
+      <div class="skill"><span class="sk-label"><i class="fa-solid fa-server"></i> Compute</span><div class="chips"><span>Linux</span><span>CUDA</span><span>A100 GPUs</span><span>HPC / SLURM</span><span>Git</span><span>Streamlit</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PUBLICATIONS ======================= -->
+<section id="publications" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Publications</h2>
+    <p class="muted reveal">Full list on <a href="https://scholar.google.com/citations?user=woiE2RUAAAAJ&hl=en" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>. My name is highlighted in <b class="me">bold</b>.</p>
+
+    <div class="pub-top reveal">
+      <div class="chart-card">
+        <div class="chart-head"><span>Publications per year</span><span class="legend" id="chartLegend"></span></div>
+        <div class="bar-chart" id="yearChart"></div>
+      </div>
+    </div>
+
+    <div class="pub-controls reveal">
+      <div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input type="search" id="pubSearch" placeholder="Search titles, authors, venues…"></div>
+      <div class="filter-row" id="typeFilters">
+        <button class="filter active" data-type="all">All</button>
+        <button class="filter" data-type="journal">Journal</button>
+        <button class="filter" data-type="conference">Conference</button>
+        <button class="filter" data-type="chapter">Book chapter</button>
+        <button class="filter" data-type="preprint">Preprint / Under review</button>
+        <button class="filter" data-type="book">Book</button>
+        <label class="toggle"><input type="checkbox" id="firstOnly"> <span>First-author only</span></label>
+      </div>
+      <p class="pub-count" id="pubCount"></p>
+    </div>
+
+    <div id="pubContainer"></div>
+  </div>
+</section>
+
+<!-- ======================= TALKS ======================= -->
+<section id="talks" class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">Conference Presentations</h2>
+    <div class="timeline">
+      <div class="tl-item reveal"><span class="tl-date">Nov 2026</span><h3>Poster · AI Student Research Symposium, Iowa State University</h3><p>“Self-Supervised Repair Framework for Defective Atomic Force Microscopy Images” (NSF-supported, Grant No. 2152117)</p></div>
+      <div class="tl-item reveal"><span class="tl-date">Apr 2026</span><h3>Poster · 3rd Annual TrAC Day, Translational AI Center, ISU</h3><p>“Label Efficient Boar Sperm Morphology Classification Using Vision Language Model”</p></div>
+      <div class="tl-item reveal"><span class="tl-date">Feb 2026</span><h3>Poster · Biophysical Society 2026 Annual Meeting, San Francisco, CA</h3><p>“In-Context Adaptation of Vision Language Models (VLMs) for Few-Shot Cell Detection in Microscopy”</p></div>
+      <div class="tl-item reveal"><span class="tl-date">Feb 2026</span><h3>Platform Talk (co-author) · Biophysical Society 2026 Annual Meeting</h3><p>“AFM-Based Force Spectroscopy for Linking Plant Cell Wall Mechanics to Agriculture,” <em>Biophysical Journal</em>, vol. 125, no. 4, suppl. 1, 249a</p></div>
+      <div class="tl-item reveal"><span class="tl-date">Oct 2025</span><h3>Poster · BMES Annual Meeting 2025, San Diego, CA</h3><p>“Conversational LLM-Based Decision Support for Defect Classification in AFM Images”</p></div>
+      <div class="tl-item reveal"><span class="tl-date">Apr 2025</span><h3>Two Posters · 2nd Annual TrAC Day, Translational AI Center, ISU</h3><p>AI for AFM imaging and microscopy</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROFESSIONAL ENGAGEMENT ======================= -->
+<section id="engagement" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Professional Engagement</h2>
+
+    <h3 class="sub-title reveal"><i class="fa-solid fa-users"></i> IEEE Leadership &amp; Volunteering</h3>
+    <div class="lead-grid">
+      <article class="lead-card reveal">
+        <div class="logo logo-ieee">IEEE</div>
+        <h4>Mentor</h4>
+        <p class="org">IEEE CS SYP Micro Mentoring Program</p>
+        <ul><li>Guide undergraduate students in AI/ML research</li><li>Support research planning and writing</li></ul>
+        <span class="when">Aug 2024 – Present</span>
+      </article>
+      <article class="lead-card reveal">
+        <div class="logo logo-ieee">IEEE</div>
+        <h4>Secretary</h4>
+        <p class="org">IEEE CS Bangladesh Section, Graduate Student Member Forum</p>
+        <ul><li>Coordinate forum activities and meetings</li><li>Engage graduate student members</li></ul>
+        <span class="when">Mar 2024 – Present</span>
+      </article>
+      <article class="lead-card reveal">
+        <div class="logo logo-ieee">IEEE</div>
+        <h4>East Asia Lead</h4>
+        <p class="org">IEEE R10 SYP Micro Summits Team, IEEE Computer Society</p>
+        <ul><li>Plan Micro Summits and elective programs</li><li>Find funding and lead meetings</li></ul>
+        <span class="when">Feb 2024 – Present</span>
+      </article>
+      <article class="lead-card reveal">
+        <div class="logo logo-ieee">WIE</div>
+        <h4>Vice-Chairperson</h4>
+        <p class="org">IEEE CUET Women in Engineering Affinity Group</p>
+        <ul><li>Managed the team</li><li>Organized technical webinars, workshops and competitions</li></ul>
+        <span class="when">Nov 2020 – May 2022</span>
+      </article>
+      <article class="lead-card reveal">
+        <div class="logo logo-ieee">PES</div>
+        <h4>Ambassador</h4>
+        <p class="org">IEEE PES Day 2021, IEEE Power &amp; Energy Society</p>
+        <ul><li>Organized power-related technical talks and webinars</li><li>Managed the team</li></ul>
+        <span class="when">Feb 2021 – Jun 2021</span>
+      </article>
+    </div>
+
+    <div class="two-col engage-cols">
+      <div class="reveal">
+        <h3 class="sub-title"><i class="fa-solid fa-file-signature"></i> Peer Reviewer · Journals</h3>
+        <ul class="review-list">
+          <li><span>Frontiers in Oncology</span><em>Frontiers Media SA · 2026</em></li>
+          <li><span>International Journal of Informatics and Communication Technology (IJ-ICT)</span><em>Inderscience &amp; IPMU · 2025 (×3)</em></li>
+          <li><span>Journal of Information Systems Engineering and Business Intelligence</span><em>Airlangga University · 2025</em></li>
+          <li><span>Systems Science and Control Engineering</span><em>Taylor &amp; Francis · 2025</em></li>
+          <li><span>Connection Science</span><em>Taylor &amp; Francis · 2024</em></li>
+          <li><span>International Journal of Computational Intelligence Systems</span><em>Springer Nature · 2024</em></li>
+        </ul>
+        <h3 class="sub-title"><i class="fa-solid fa-file-circle-check"></i> Peer Reviewer · Conferences</h3>
+        <ul class="review-list">
+          <li><span>46th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)</span><em>2024</em></li>
+          <li><span>Poster Reviewer, SciBlitz 1.0, IEEE CUET Student Branch</span><em>2025</em></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3 class="sub-title"><i class="fa-solid fa-microphone"></i> Invited Talks &amp; Keynotes</h3>
+        <ul class="review-list">
+          <li><span>Invited Speaker, “HerTech Hustle,” IEEE Premier University WIE Affinity Group</span><em>2026</em></li>
+          <li><span>Keynote Speaker, CV Writing &amp; Social Communication Excellence, IEEE CUET SB</span><em>Nov 2024</em></li>
+          <li><span>Keynote Speaker, “ETE INFIXON 2023,” CUET</span><em>2023</em></li>
+          <li><span>Keynote Speaker, IEEE PES YP’s Congress MCDPAC</span><em>2022</em></li>
+        </ul>
+        <h3 class="sub-title"><i class="fa-solid fa-gavel"></i> Judging</h3>
+        <ul class="review-list">
+          <li><span>Invited Judge, STEM case competition “Sciblitz 2.0,” IEEE CUET SB</span><em>Jul 2026</em></li>
+          <li><span>Invited Judge, STEM case competition “TRISCEND 1.0,” IEEE CUET WIE</span><em>Dec 2025</em></li>
+          <li><span>Judge, Technical Article Writing, “Tech Spark 2.0,” IEEE CUET SB</span><em>2023</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AWARDS ======================= -->
+<section id="awards" class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">Honors &amp; Awards</h2>
+    <div class="award-grid">
+      <article class="award-card featured reveal"><i class="fa-solid fa-trophy"></i><div><h4>Research Excellence Award</h4><p>Iowa State University</p><span class="when">Aug 2026</span></div></article>
+      <article class="award-card reveal"><i class="fa-solid fa-pen-nib"></i><div><h4>Top 5 Article Writer, IEEE Region 10</h4><p>“Global Let’s Read Project,” IEEE SLTC Student Branch</p><span class="when">2021</span></div></article>
+      <article class="award-card reveal"><i class="fa-solid fa-medal"></i><div><h4>Champion, Content Writing Competition</h4><p>IEEE BUBT &amp; IEEE PES BUBT Student Branch</p><span class="when">2021</span></div></article>
+      <article class="award-card reveal"><i class="fa-solid fa-medal"></i><div><h4>1st Runner-Up, Review Paper Writing</h4><p>Covid-19 Combatants Unification Competition, IEEE CS BRACU SBC</p><span class="when">2020</span></div></article>
+      <article class="award-card reveal"><i class="fa-solid fa-puzzle-piece"></i><div><h4>6th Place, Problem Solving Contest</h4><p>“WEAVE 2020,” IEEE BUP WIE Affinity Group</p><span class="when">2020</span></div></article>
+      <article class="award-card reveal"><i class="fa-solid fa-award"></i><div><h4>Technical Merit Scholarship</h4><p>Chittagong University of Engineering &amp; Technology</p><span class="when">2018</span></div></article>
+      <article class="award-card reveal"><i class="fa-solid fa-award"></i><div><h4>JSC Talent Pool Board Scholarship</h4><p>Dhaka Education Board</p><span class="when">2012</span></div></article>
+    </div>
+
+    <h3 class="sub-title reveal"><i class="fa-solid fa-certificate"></i> Certifications</h3>
+    <div class="chips cert-chips reveal">
+      <a href="https://bit.ly/3wqDDZS" target="_blank" rel="noopener">Neural Networks and Deep Learning · Coursera</a>
+      <a href="https://bit.ly/3wzMoRf" target="_blank" rel="noopener">Neural Network from Scratch in TensorFlow · Coursera</a>
+      <a href="https://bit.ly/39uufwh" target="_blank" rel="noopener">Machine Learning for All · Coursera</a>
+      <a href="https://lnkd.in/dTk7HEPa" target="_blank" rel="noopener">AI and Machine Learning with Python · SKITBI</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Contact</h2>
+    <p class="muted reveal">I welcome conversations about research collaborations and internship opportunities.</p>
+    <div class="contact-wrap">
+      <div class="contact-cards">
+        <a class="c-card reveal" href="mailto:angona3@iastate.edu"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p>angona3@iastate.edu</p></div></a>
+        <a class="c-card reveal" href="https://www.linkedin.com/in/angona-biswas-15944a193/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i><div><h4>LinkedIn</h4><p>angona-biswas</p></div></a>
+        <a class="c-card reveal" href="https://scholar.google.com/citations?user=woiE2RUAAAAJ&hl=en" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i><div><h4>Google Scholar</h4><p>Publications &amp; citations</p></div></a>
+        <a class="c-card reveal" href="https://github.com/AngonaBiswas" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><div><h4>GitHub</h4><p>AngonaBiswas</p></div></a>
+        <a class="c-card reveal" href="https://maps.google.com/?q=Coover+Hall+Iowa+State+University+Ames+IA" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><div><h4>Office</h4><p>Coover Hall, 2520 Osborn Dr, Ames, IA 50011</p></div></a>
+      </div>
+      <div class="vcard reveal">
+        <img src="assets/img/profile.jpg" alt="Angona Biswas">
+        <h4>Angona Biswas</h4>
+        <p>Ph.D. Student · ECpE<br>Iowa State University</p>
+        <a class="solid-btn" href="assets/files/angona_biswas.vcf" download><i class="fa-solid fa-address-card"></i> Save contact (vCard)</a>
+        <button class="ghost-btn" data-copy="angona3@iastate.edu"><i class="fa-regular fa-copy"></i> Copy email</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Angona Biswas · Iowa State University · Last updated December 2026</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="toast" id="toast"></div>
+
+<!-- Cite modal -->
+<div class="modal" id="citeModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="citeTitle">
+    <div class="modal-head"><h3 id="citeTitle">Cite</h3><button class="icon-btn close" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+    <pre id="bibtex"></pre>
+    <div class="modal-actions">
+      <button class="solid-btn" id="copyBib"><i class="fa-regular fa-copy"></i> Copy</button>
+      <button class="ghost-btn" id="downloadBib"><i class="fa-solid fa-download"></i> Download</button>
+    </div>
+  </div>
+</div>
+
+<!-- Search modal -->
+<div class="modal" id="searchModal" aria-hidden="true">
+  <div class="modal-box search-box-modal" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-input"><i class="fa-solid fa-magnifying-glass"></i><input type="text" id="siteSearch" placeholder="Search the site…" autocomplete="off"><kbd>Esc</kbd></div>
+    <ul id="searchResults"></ul>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
