@@ -117,7 +117,9 @@ a:hover { text-decoration: underline; }
 [data-tip]:hover::after { content: attr(data-tip); position: absolute; bottom: 115%; left: 50%; transform: translateX(-50%);
   background: #222; color: #fff; font-size: .72rem; padding: 3px 8px; border-radius: 5px; white-space: nowrap; pointer-events: none; }
 
-.about p { margin: 0 0 14px; }
+.about p { margin: 0 0 14px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.about .typed-line, .about .download { text-align: left; }
+.callout span { text-align: justify; hyphens: auto; }
 .typed-line { font-size: 1.15rem; color: var(--muted); }
 .typed { color: var(--accent); font-weight: 600; }
 .caret { color: var(--accent); animation: blink 1s step-end infinite; margin-left: 1px; }
