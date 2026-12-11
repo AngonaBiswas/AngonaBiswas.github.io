@@ -5,7 +5,7 @@
 
 /* ---------- NEWS (newest first) ---------- */
 const NEWS = [
-  { date: "Dec 2026", text: "Graduating with an M.Sc. in Electrical Engineering. Seeking Summer 2027 research internships in foundation models, agentic AI and generative vision." },
+  { date: "Dec 2026", text: "Graduating with an <strong>M.Sc. in Electrical Engineering</strong> from Iowa State University. Seeking <strong>Summer 2027 research internships</strong> in foundation models, agentic AI and generative vision." },
   { date: "Nov 2026", text: "Presented a poster on a self-supervised repair framework for defective AFM images at the AI Student Research Symposium, Iowa State University (NSF-supported)." },
   { date: "Sep 2026", text: "Paper on mask-guided inpainting for AFM artifact removal published in <em>Micron</em> (Elsevier)." },
   { date: "Aug 2026", text: "Received the <strong>Research Excellence Award</strong> from Iowa State University." },
